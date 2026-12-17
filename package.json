@@ -1,0 +1,41 @@
+{
+  "name": "agent-pm-github-issues",
+  "version": "0.1.0",
+  "description": "Project management for AI coding agents on GitHub or GitLab issues: plans in .pm/, tested CLI for validate, sync, next, blocked, standup and worktrees.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "agent-pm": "dist/agent-pm.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "ai-agents",
+    "project-management",
+    "github-issues",
+    "gitlab",
+    "agent-skills",
+    "worktrees",
+    "claude-code"
+  ]
+}
